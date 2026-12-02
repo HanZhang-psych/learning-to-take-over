@@ -3,37 +3,19 @@
 Analysis code and data for:
 
 > Zhang, H., Done, B., Schneider, S., Rajan, N., Johnson, D., & Stevens, G. *Learning to Take Over:
-> Modeling Gaze Strategy and Performance Across Repeated Takeovers.* Manuscript in preparation.
+> Modeling Gaze Behavior and Performance Across Repeated Takeovers.* 
 
-Sixty drivers completed six emergency takeovers from SAE Level 3 automation in a mixed-reality
-driving simulator while playing a visual–manual game. The notebook here reproduces every number,
-table, and figure reported in the manuscript from two trial-level tables.
 
 ## Contents
 
 | path | what it is |
 |---|---|
-| `analysis/02_analysis.ipynb` | The full analysis: learning curves for takeover speed, takeover quality, game performance and gaze allocation; timing of gaze transitions within the game cycle; and regressions of takeover outcomes on gaze switching. Writes figures to `outputs/figures/`. |
+| `analysis/02_analysis.ipynb` | Analysis notebook |
 | `data/trials.csv` | One row per driver and trial (60 drivers × 6 trials, 359 rows). Takeover speed (gaze RT, control RT), takeover quality (steering variability, maximum brake force, crash), game performance, and gaze allocation during the game (time on tablet, time on road, switch rate). |
 | `data/glance_timing.csv` | Every tablet-to-road and road-to-tablet gaze transition during active play, with its time in seconds after the bird cleared the last pair of pipes. |
 | `requirements.txt` | Pinned package versions used for the reported results (Python 3.10). |
 
-Raw simulator recordings and the per-run scoring code are not included.
-
-## Running the analysis
-
-```bash
-pip install -r requirements.txt
-jupyter nbconvert --to notebook --execute --inplace analysis/02_analysis.ipynb
-```
-
-The notebook can be run from the repository root or from `analysis/`. The Bayesian learning
-models are fit with PyMC using a fixed seed; posterior summaries should reproduce to the
-reported precision on the pinned versions, with small platform-dependent differences possible in
-the third decimal.
-
-On macOS with Xcode 26, PyTensor's C backend may fail with a `-ld64` linker error; see the
-PyTensor issue tracker for the workaround.
+Raw simulator recordings and raw data cleaning code are not included.
 
 ## Columns in `data/trials.csv`
 
