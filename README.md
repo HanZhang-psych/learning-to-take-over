@@ -3,7 +3,7 @@
 Analysis code and data for:
 
 > Zhang, H., Done, B., Schneider, S., Rajan, N., Johnson, D., & Stevens, G. *Learning to Take Over:
-> Modeling Gaze Behavior and Performance Across Repeated Takeovers.* 
+> Adaptive Gaze Strategy and Performance Gains Across Repeated Takeovers.* 
 
 
 ## Contents
